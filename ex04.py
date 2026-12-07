@@ -4,5 +4,5 @@ print(int(numero_texto) + int(numero_texto)) # Converte em INT e soma os valores
 
 print(int(3.99)) # Não arredonda. Corta casas decimais, mostra 3.
 print(int(-3.99)) # Não arredonda. Corta casas decimais, mostra -3.
-print(round(3.99)) # Arredonda.
-print(round(-3.99))
+print(round(3.99)) # Arredonda, 4.
+print(round(-3.99)) # Arredonda, -4.
