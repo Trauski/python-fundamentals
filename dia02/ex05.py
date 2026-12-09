@@ -12,7 +12,7 @@ valor_compra = qtd_moeda * preco_compra
 custo_total = (1 + taxa_corretora/100)*valor_compra # Somente o que "sai do saldo", ainda não incluir taxa venda.
 receita = (valor_venda) - (valor_venda*taxa_corretora/100) # Descontando taxa na venda
 resultado = receita - custo_total
-resultado_pct = (resultado/custo_total) * 100
+resultado_pct = (resultado/preco_compra) * 100
 
 print("\n=== Relatório ===\n")
 
