@@ -16,10 +16,10 @@ resultado_pct = (resultado/preco_compra) * 100
 
 print("\n=== Relatório ===\n")
 
-print(f"Custo total (com taxa de compra):........R${custo_total:,.2f}\n"
-      f"Receita líquida (com taxa de venda):.....R${receita:,.2f}\n"
-      f"Resultado:...............................R${resultado:,.2f}\n"
-      f"Resultado (%):.............................{resultado_pct:,.2f}%")
+print(f"Custo total (com taxa de compra):........${custo_total:,.2f}\n"
+      f"Receita líquida (com taxa de venda):.....${receita:,.2f}\n"
+      f"Resultado:...............................${resultado:,.2f}\n"
+      f"Resultado (%):............................{resultado_pct:,.2f}%")
 
 
 
